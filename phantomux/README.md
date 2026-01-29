@@ -1,6 +1,6 @@
 # PhantomUX
 
-**PhantomUX** is a high-performance, standalone Python load-testing tool designed to test REST APIs and WebSockets. It uses an asynchronous engine (`asyncio` + `aiohttp`) to generate high concurrency from a single machine.
+**PhantomUX** is a high-performance, standalone Python load-testing tool inspired by Gatling. It uses an asynchronous engine (`asyncio` + `aiohttp`) to generate high concurrency from a single machine.
 
 ## Features
 
@@ -9,15 +9,14 @@
 - **Web Dashboard**: Optional real-time WebSocket-based web UI.
 - **Reporting**: JSON reports with granular time-series data.
 - **Standalone**: No external databases or heavy dependencies required.
-- **Distributed Testing (Massive Scale)**: Simulate **lakhs of users (100,000+)** using Master-Worker architecture.
 
 ## Installation
 
 Requires Python 3.8+.
 
 ```bash
-git clone https://github.com/Prajithtester/PhantomUX.git
-cd PhantomUX
+git clone https://github.com/your/phantomux.git
+cd phantomux
 pip install -e .
 ```
 
@@ -26,7 +25,7 @@ pip install -e .
 ### Basic CLI Mode
 Run a load test with live terminal stats:
 ```bash
-phantomux start https://target.com --users 50 --duration 60
+phantomux https://target.com --users 50 --duration 60
 ```
 
 ### Interactive Mode
@@ -35,7 +34,14 @@ Guided question-driven setup:
 phantomux interactive
 ```
 
+### Protocol Detection
+PhantomUX automatically detects whether you are testing a **REST API** or a **WebSocket** based on the URL:
+- **REST API**: URLs starting with `http://` or `https://`.
+- **WebSocket**: URLs starting with `ws://` or `wss://`.
+
 ### Distributed Testing (Massive Scale)
+To simulate **lakhs of users (100,000+)**, use the Master-Worker architecture:
+
 1. **Start Workers**: On auxiliary servers, run:
    ```bash
    phantomux worker --port 9000
