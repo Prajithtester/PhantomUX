@@ -1,0 +1,4 @@
+url,users,duration,ramp,method,web,payload
+https://example.com,2,5,1,GET,false,
+https://google.com,2,5,1,GET,false,
+EOF

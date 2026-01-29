@@ -1,0 +1,8 @@
+{
+    "url": "https://example.com",
+    "users": 20,
+    "duration": 30,
+    "ramp": 5,
+    "method": "GET",
+    "web": true
+}

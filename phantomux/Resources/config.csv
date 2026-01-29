@@ -1,0 +1,2 @@
+url,users,duration,ramp,method,web,origin,referer,payload
+ws://127.0.0.1:8888/ws,5,10,2,GET,false,http://local,http://local/ref,{"action":"test"}

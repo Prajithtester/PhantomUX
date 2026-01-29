@@ -1,0 +1,16 @@
+{
+  "summary": {
+    "rps": 0.02,
+    "avg_latency": 300838.72,
+    "p50": 11.0,
+    "p90": 17.0,
+    "p99": 45.0,
+    "error_rate": 0.0,
+    "count": 1852
+  },
+  "time_series": [],
+  "metadata": {
+    "timestamp": 1769666610,
+    "tool": "PhantomUX"
+  }
+}

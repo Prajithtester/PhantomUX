@@ -1,0 +1,101 @@
+{
+  "summary": {
+    "rps": 2.28,
+    "avg_latency": 790.61,
+    "p50": 777.13,
+    "p90": 943.08,
+    "p99": 1010.75,
+    "error_rate": 14.29,
+    "count": 14
+  },
+  "time_series": [
+    {
+      "timestamp": 1769661502.4361615,
+      "latency": 747.7852399999847,
+      "status": 200,
+      "error": null
+    },
+    {
+      "timestamp": 1769661503.2071128,
+      "latency": 770.892331999903,
+      "status": 200,
+      "error": null
+    },
+    {
+      "timestamp": 1769661503.6202354,
+      "latency": 929.499104000115,
+      "status": 200,
+      "error": null
+    },
+    {
+      "timestamp": 1769661504.1560946,
+      "latency": 948.8960630001202,
+      "status": 200,
+      "error": null
+    },
+    {
+      "timestamp": 1769661504.403681,
+      "latency": 783.3624769998551,
+      "status": 200,
+      "error": null
+    },
+    {
+      "timestamp": 1769661504.8271253,
+      "latency": 670.9387799999149,
+      "status": 200,
+      "error": null
+    },
+    {
+      "timestamp": 1769661505.4237335,
+      "latency": 1019.9955230000342,
+      "status": 200,
+      "error": null
+    },
+    {
+      "timestamp": 1769661505.6430469,
+      "latency": 815.834827999879,
+      "status": 200,
+      "error": null
+    },
+    {
+      "timestamp": 1769661506.0853043,
+      "latency": 661.5031660001023,
+      "status": 200,
+      "error": null
+    },
+    {
+      "timestamp": 1769661506.5529,
+      "latency": 909.7613929998261,
+      "status": 200,
+      "error": null
+    },
+    {
+      "timestamp": 1769661506.8245873,
+      "latency": 739.2090140001528,
+      "status": 200,
+      "error": null
+    },
+    {
+      "timestamp": 1769661507.2119722,
+      "latency": 658.988435999845,
+      "status": 200,
+      "error": null
+    },
+    {
+      "timestamp": 1769661507.7219014,
+      "latency": 896.5983160001088,
+      "status": 0,
+      "error": "Connector is closed."
+    },
+    {
+      "timestamp": 1769661507.727302,
+      "latency": 515.2897939999548,
+      "status": 0,
+      "error": "Connector is closed."
+    }
+  ],
+  "metadata": {
+    "timestamp": 1769661507,
+    "tool": "PhantomUX"
+  }
+}
